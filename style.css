@@ -1,0 +1,419 @@
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+.merriweather-normal{
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.inter-normal {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Section-1 starts from here... */
+
+.section1{
+    width: 1320px;
+    height: 600px;
+    background-image:linear-gradient(to bottom, rgba(7, 2, 17, 1) 0%, rgba(7, 2, 17, 0) 100%), url("images/Banner\ Image.png");
+    border-radius: 16px;
+    margin: 50px auto;
+    padding: 177px 344px;
+}
+.section1-box{
+    height: 246px;
+    width: 632px;
+    color: white;
+    text-align: center;
+}
+.section1-box p{
+    font-size: 32px;
+}
+.section1-box h1{
+    font-size: 72px;
+}
+
+/* End of Section-1 */
+/* Starts section-2 */
+
+.section2{
+    height: 802px;
+    width: 803px;
+    margin: 120px auto;
+    text-align: center;
+}
+.section2 h1{
+    font-size: 88px;
+    color: #FF0000;
+}
+.section2 p{
+    font-size: 24px;
+    margin-top: 48px;
+    color: #FF0000;
+}
+.section2 h3{
+    font-size: 48px;
+    font-style: bold;
+}
+.section2 .div-image{
+    height: 500px;
+    width: 803px;
+    margin-top: 50px;
+}
+/* End of Section-2 */
+/* Starts section-3 */
+
+.section3{
+    height: 600px;
+    width: 1320px;
+    margin: 120px auto;
+    background-image:linear-gradient(to right, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)),url('images/Vectorrr.png');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    border-radius: 16px;
+
+}
+.section3-text h1{
+    font-weight: bold;
+    font-size: 64px;
+    height: 176px;
+    width: 642px;
+    color: white;
+}
+.section3-text p{
+    height: 60px;
+    width: 700px;
+    color: white;
+}
+.section3-text button{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.section3-image{
+    width: 320px;
+    height: 465px;
+}
+/* End of Section-3 */
+/* Starts section-4 */
+
+.section4{
+    height: 482px;
+    width: 1320px;
+    margin: 120px auto;
+    padding: 100px 385px;
+    background: linear-gradient(to bottom,rgba(217, 137, 137, 0.2),#ffffff);
+}
+.section4-box{
+    height: 272px;
+    width: 550px;
+    text-align: center;
+}
+.section4-box p{
+    font-size: 32px;
+    font-weight: 500;
+    margin: 9px auto;
+}
+.section4-box span{
+    color: #FF0000;
+}
+.section4-box button{
+    height: 67px;
+    width: 165px;
+    background-color: #FF0000;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 16px 32px;
+    border-radius: 8px;
+    border: none;
+    margin: 48px auto;
+}
+
+/* End of Section-4 */
+/* Starts section-5 */
+
+.section5{
+    height: 463px;
+    width: 1320px;
+    margin: 120px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section5 .div1{
+    height: 255px;
+    width: 393px;
+}
+.section5 .div1 .red-p{
+    font-size: 24px;
+    color: #FF0000;
+}
+.section5 .div1 h1{
+    font-size: 48px;
+}
+.section5 .div1 .black-p{
+    font-size: 20px;
+    color: rgba(7, 2, 17, 0.6);
+}
+.section5 .div2{
+    border: 5px solid #FF0000;
+    border-radius: 50%;
+    height: 463px;
+    width: 463px;
+    padding: 45px;
+}
+.section5 .div2 img{
+    height: 364px;
+    width: 364px;
+}
+.section5 .div3{
+    height: 360px;
+    width: 276px;
+    margin-top: 102px;
+}
+.section5 .div3 h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #FF0000;
+}
+.section5 .div3 p{
+    height: 96px;
+    width: 276px;
+    font-size: 20px;
+    color: rgba(7, 2, 17, 0.6);
+    margin-top: 20px;
+}
+.section5 .div3 img{
+    margin-top: 42px;
+}
+/* End of Section-5 */
+/* Starts section-6 */
+
+.section6{
+    height: 987px;
+    width: 1320px;
+    margin: 120px auto;
+}
+.section6 .text-contents{
+    height: 260px;
+    width: 1070px;
+    margin: 0 auto;
+    text-align: center;
+}
+.section6 .text-contents .first-content{
+    font-size: 24px;
+}
+.section6 .text-contents .second-content{
+    font-size: 72px;
+    margin-top: 28px;
+}
+.section6 .text-contents .second-content span{
+    color: #FF0000;
+}
+.section6 .text-contents .third-content{
+    font-size: 20px;
+    margin-top: 28px;
+    color: rgba(7, 2, 17, 0.6);
+}
+.section6 .image-contents{
+    width: 1320px;
+    height: 662px;
+    margin-top: 64px;
+}
+.images{
+    height: 433px;
+    width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.image-box-right{
+    height: 306px;
+    width: 306px;
+    margin-top: 130px;
+}
+.image-box-right img{
+    height: 220.5px;
+    width: 220.5px;
+}
+.image-box-left img{
+    height: 578px;
+    width: 675px;
+    margin-top: 300px;
+    margin-left: 80px;
+}
+.bottom-image{
+    background-image: url(images/Rectangle\ 2.png);
+    height: 229px;
+    width: 1320px;
+}
+
+/* End of Section-6 */
+/* Starts section-5 */
+
+.section7{
+    height: 1163px;
+    width: 1320px;
+    margin: 0 auto;
+}
+.section7 h2{
+    font-size: 24px;
+    font-weight: 600;
+    color: red;
+}
+.section7 h1{
+    font-size: 48px;
+    color: black;
+}
+.section7 p{
+    height: 64px;
+    width: 896px;
+    font-size: 20px;
+    color: rgba(7, 2, 17, 0.6);
+    margin-bottom: 48px;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+    margin: 0 auto;
+}
+
+/* End of Section-7 */
+/* Starts section-8 */
+
+.section8{
+    height: 616px;
+    width: 1320px;
+    margin: 120px auto; 
+    background-color: rgba(255, 0, 0, 0.05); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+
+.mail-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    height: 336px;
+    width: 896px;
+}
+
+.mail-container h1{
+    font-size: 48px;
+    color: black;
+    height: 60px;
+    width: 512px;
+    margin-top: 40px;
+}
+.mail-container p{
+    height: 64px;
+    width: 896px;
+    font-size: 20px;
+    color: rgba(7, 2, 17, 0.6);
+    margin-bottom: 48px;
+    text-align: center;
+    margin-top: 22px;
+}
+
+.form-container {
+    height: 72px;
+    width: 648px;
+    margin: 48px 124px;
+    display: flex;
+}
+.form-container input{
+    padding: 10px 20px;
+    border: none;
+    height: 72px;
+    width: 438px;
+    font-size: 18px;
+    border-radius: 50px 0 0 50px;
+}
+.form-container button{
+    background: red;
+    color: white;
+    font-size: 20px;
+    border: none;
+    height: 72px;
+    width: 210px;
+    cursor: pointer;
+    border-radius: 0 50px 50px 0;
+}
+
+/* End of Section-8 */
+/* Starts section-9 */
+
+.section9{
+    height: 600px;
+    width: 1520px;
+    border: #FF0000;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.section9a{
+    height: 80px;
+    width: 1185px;
+    margin: 120px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.box1{
+    height: 80px;
+    width: 375px;
+    font-size: 24px;
+    color: #ffffff;
+}
+.box2{
+    height: 80px;
+    width: 375px;
+    font-size: 24px;
+    color: #ffffff;
+    text-align: right;
+}
+.section9b{
+    height: 64px;
+    width: 328px;
+    display: flex;
+    gap: 24px;
+    margin-bottom: 100px;
+}
+.section9b img{
+    height: 64px;
+    width: 64px;
+}
+.section9c{
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    color: white;
+    width: 1200px;
+}
+.section9c p{
+    height: 29px;
+    width: 295px;
+}
+.second-paragraph{
+    height: 29px;
+    width: 145px;
+    text-align: right;
+}
